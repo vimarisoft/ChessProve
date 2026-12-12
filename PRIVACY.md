@@ -42,3 +42,8 @@ ChessProve is not directed at children under 13 and does not knowingly collect p
 
 If the app's data handling changes, this document will be updated and the "Last updated" date will change. The history of changes is available in this repository.
 
+## Contact
+
+If you have questions about this privacy policy, write to
+[vimarisoft@gmail.com](mailto:vimarisoft@gmail.com).
+
