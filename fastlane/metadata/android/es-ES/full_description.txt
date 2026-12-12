@@ -1,0 +1,23 @@
+ChessProve convierte los errores de sus partidas de Lichess en entrenamiento personalizado.
+
+Importe sus partidas, ya analizadas por Lichess, y ChessProve las estudiará todas juntas en lugar de una a una. Encontrará los errores graves y las oportunidades perdidas, los agrupará por tipo de error y le propondrá ejercicios con posiciones de sus propias partidas.
+
+QUÉ PUEDE HACER
+• Importar sus partidas de Lichess: las más recientes, las más antiguas o un rango de fechas.
+• Revisión de errores: recorre todos sus errores graves, fíltrelos, abra la posición y márquela como revisada.
+• Entrenador de errores: posiciones de sus partidas. Decide si la jugada que hizo fue un error grave o no.
+• Entrenador de hábitos: practique buenos hábitos de pensamiento jugada a jugada contra los motores Stockfish y Lc0 incluidos, por ejemplo preguntándote "¿Qué quiere el rival?".
+• Estadísticas: descubra qué tipos de error comete más y cómo evolucionan.
+• Sugerencias: la pantalla de inicio le indica qué entrenar a continuación según sus errores más recientes.
+• Móviles y tabletas: dos columnas en pantallas grandes, tema oscuro y claro, español e inglés.
+
+PRIVADA POR DISEÑO
+No hay cuenta ni registro. Sus partidas y resultados se guardan solo en su dispositivo. La app se conecta a la API pública de Lichess para descargar sus partidas y no envía nada más a ningún sitio. La política de privacidad está en el repositorio del código fuente.
+
+BETA
+Es una versión temprana. Los datos locales pueden borrarse al actualizar la app, así que quizá tenga que volver a importar tus partidas. Los informes de fallos y las ideas son bienvenidos en el repositorio.
+
+CÓDIGO ABIERTO
+El código fuente está disponible en https://github.com/vimarisoft/ChessProve
+
+ChessProve es un proyecto independiente y no está afiliado a Lichess.

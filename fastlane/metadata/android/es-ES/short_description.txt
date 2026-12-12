@@ -1,0 +1,1 @@
+Importe partidas de Lichess, revise sus errores y entrene para no repetirlos.

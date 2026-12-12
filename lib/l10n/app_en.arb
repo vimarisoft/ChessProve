@@ -1,0 +1,1050 @@
+
+{
+  "@@locale": "en",
+  "appTitle": "ChessProve",
+  "@appTitle": {
+    "description": "App title shown in the task switcher"
+  },
+  "homeNoGames": "You have no games yet. Load your most recent ones from Lichess.",
+  "homeTagFrequent": "“{tag}” is one of the most frequent ({percent}%) of your latest blunders.",
+  "@homeTagFrequent": {
+    "placeholders": {
+      "tag": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "homeTagFrequentMisses": "“{tag}” is one of the most frequent ({percent}%) of your latest misses.",
+  "@homeTagFrequentMisses": {
+    "placeholders": {
+      "tag": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "homeTagWorsening": "“{tag}” went from {previous}% to {percent}% of your latest blunders.",
+  "@homeTagWorsening": {
+    "placeholders": {
+      "tag": {
+        "type": "String"
+      },
+      "previous": {
+        "type": "int"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "homeTagWorseningMisses": "“{tag}” went from {previous}% to {percent}% of your latest misses.",
+  "@homeTagWorseningMisses": {
+    "placeholders": {
+      "tag": {
+        "type": "String"
+      },
+      "previous": {
+        "type": "int"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "homeTagFrequentWorsening": "“{tag}” is frequent and getting worse: from {previous}% to {percent}% of your latest errors.",
+  "@homeTagFrequentWorsening": {
+    "placeholders": {
+      "tag": {
+        "type": "String"
+      },
+      "previous": {
+        "type": "int"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "homeTagFrequentWorseningMisses": "“{tag}” is frequent and getting worse: from {previous}% to {percent}% of your latest misses.",
+  "@homeTagFrequentWorseningMisses": {
+    "placeholders": {
+      "tag": {
+        "type": "String"
+      },
+      "previous": {
+        "type": "int"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "homeTagImproving": "“{tag}” dropped from {previous}% to {percent}% of your latest errors. Well done!",
+  "@homeTagImproving": {
+    "placeholders": {
+      "tag": {
+        "type": "String"
+      },
+      "previous": {
+        "type": "int"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "homeTagImprovingMisses": "“{tag}” dropped from {previous}% to {percent}% of your latest misses. Well done!",
+  "@homeTagImprovingMisses": {
+    "placeholders": {
+      "tag": {
+        "type": "String"
+      },
+      "previous": {
+        "type": "int"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "ecoSuperGroupFlank": "Flank openings",
+  "ecoSuperGroupEnglish": "English opening",
+  "ecoSuperGroupIndianFlank": "Indian flank systems",
+  "ecoSuperGroupSemiOpen": "Semi-open games",
+  "ecoSuperGroupOpen": "Open games",
+  "ecoSuperGroupClosed": "Closed and Indian systems",
+  "ecoShortA00": "Irregular / Flank",
+  "ecoShortA04": "Réti",
+  "ecoShortA10": "English",
+  "ecoShortA40": "Queen's Pawn Indian",
+  "ecoShortA51": "Budapest Gambit",
+  "ecoShortA53": "Old Indian / Benoni / Benko",
+  "ecoShortA80": "Dutch",
+  "ecoShortB00": "Irregular Semi-open",
+  "ecoShortB01": "Scandinavian",
+  "ecoShortB06": "Pirc",
+  "ecoShortB20": "Sicilian",
+  "ecoShortC00": "French",
+  "ecoShortC20": "Open Game",
+  "ecoShortC40": "Open — Knights",
+  "ecoShortC50": "Italian",
+  "ecoShortC60": "Ruy López",
+  "ecoShortD00": "Queen's Pawn Irregular",
+  "ecoShortD10": "Slav",
+  "ecoShortD70": "Neo-Grünfeld",
+  "ecoShortD80": "Grünfeld",
+  "ecoShortE00": "Catalan",
+  "ecoShortE12": "Queen's Indian",
+  "ecoShortE60": "King's Indian",
+  "ecoNameA00": "Irregular / Flank Openings",
+  "ecoNameA04": "Réti Opening",
+  "ecoNameA10": "English Opening",
+  "ecoNameA40": "Queen's Pawn — Indian systems",
+  "ecoNameA51": "Budapest Gambit",
+  "ecoNameA53": "Old Indian / Benoni / Benko",
+  "ecoNameA80": "Dutch Defence",
+  "ecoNameB00": "Irregular Semi-open",
+  "ecoNameB01": "Scandinavian Defence",
+  "ecoNameB02": "Alekhine's Defence",
+  "ecoNameB06": "Pirc Defence",
+  "ecoNameB10": "Caro-Kann Defence",
+  "ecoNameB20": "Sicilian Defence",
+  "ecoNameC00": "French Defence",
+  "ecoNameC20": "Open Game — 1.e4 e5",
+  "ecoNameC40": "Open Game — Knights",
+  "ecoNameC50": "Italian Game",
+  "ecoNameC60": "Ruy López (Spanish Opening)",
+  "ecoNameD00": "Queen's Pawn — Irregular",
+  "ecoNameD10": "Slav Defence",
+  "ecoNameD20": "Queen's Gambit Accepted",
+  "ecoNameD30": "Queen's Gambit Declined",
+  "ecoNameD70": "Neo-Grünfeld Defence",
+  "ecoNameD80": "Grünfeld Defence",
+  "ecoNameE00": "Catalan Opening",
+  "ecoNameE10": "Blumenfeld / Bogo-Indian",
+  "ecoNameE12": "Queen's Indian Defence",
+  "ecoNameE20": "Nimzo-Indian Defence",
+  "ecoNameE60": "King's Indian Defence",
+  "engineLevelBest": "{name} (best)",
+  "@engineLevelBest": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "drawResultLabel": "Draw",
+  "playerAnonymous": "Anonymous",
+  "importProcessing": "Processing...",
+  "@importProcessing": {
+    "description": "Fallback text of the game import progress SnackBar"
+  },
+  "actionHide": "Hide",
+  "importFinished": "Finished.",
+  "@importFinished": {
+    "description": "Fallback text when the game import ends without a summary"
+  },
+  "actionClose": "Close",
+  "errorWithDetail": "Error: {detail}",
+  "@errorWithDetail": {
+    "description": "Error prefix followed by the error text",
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "statistics": "Statistics",
+  "filters": "Filters",
+  "unmarkReviewed": "Unmark as reviewed",
+  "markReviewed": "Mark as reviewed",
+  "markedReviewed": "Marked as reviewed",
+  "markedUnreviewed": "Marked as not reviewed",
+  "actionRetry": "Retry",
+  "gamePhase": "Game phase",
+  "status": "Status",
+  "sortBy": "Sort",
+  "sortByLoss": "By loss",
+  "sortNewest": "Newest",
+  "sortOldest": "Oldest",
+  "date": "Date",
+  "dateFrom": "From",
+  "clearDateFrom": "Clear start date",
+  "dateTo": "To",
+  "clearDateTo": "Clear end date",
+  "actionApply": "Apply",
+  "loadingBlunders": "Loading blunders…",
+  "blunders": "Blunders",
+  "errorUnknown": "Unknown error",
+  "lossWithChain": "Loss: {loss} ({chain})",
+  "@lossWithChain": {
+    "placeholders": {
+      "loss": {
+        "type": "String"
+      },
+      "chain": {
+        "type": "String"
+      }
+    }
+  },
+  "selectBlunderToReview": "Select a blunder to review it",
+  "noBlundersWithFilters": "No blunders match these filters",
+  "blunderTitle": "Blunder — {move} ({color})",
+  "@blunderTitle": {
+    "placeholders": {
+      "move": {
+        "type": "String"
+      },
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "blunderStatsTitle": "Blunder statistics",
+  "noBlundersForFilter": "No blunders for this filter",
+  "noData": "No data",
+  "reviewed": "Reviewed",
+  "games": "Games",
+  "blundersPerGame": "Blunders / game",
+  "basedOnBlunders": "based on {count, plural, one{{count} blunder} other{{count} blunders}}",
+  "@basedOnBlunders": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tacticalPercentNote": "A blunder can have several themes, so the percentages may add up to more than 100 %.",
+  "moreItems": "+ {count} more",
+  "@moreItems": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "showLess": "Show less",
+  "weeklyTrend": "Weekly trend",
+  "perGameShort": "Per game",
+  "total": "Total",
+  "weeksShort": "{count} wk",
+  "@weeksShort": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rangeAll": "All",
+  "gamesCount": "{count, plural, one{{count} game} other{{count} games}}",
+  "@gamesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "perGame": "{value} per game",
+  "@perGame": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "pickStartDate": "Start date",
+  "pickEndDate": "End date",
+  "trainerSetupTitle": "Set up training",
+  "order": "Order",
+  "orderRandom": "Random",
+  "orderMostFailed": "Most failed",
+  "blunderCountLabel": "Number of blunders",
+  "blundersCount": "{count, plural, one{{count} blunder} other{{count} blunders}}",
+  "@blundersCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "positionsCountInTotal": "{count, plural, one{{count} position in total} other{{count} positions in total}}",
+  "@positionsCountInTotal": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewStatus": "Review status",
+  "opening": "Opening",
+  "@opening": {
+    "description": "Chess opening; also the first phase of a game"
+  },
+  "dateRange": "Date range",
+  "noLowerLimit": "No lower limit",
+  "actionRemove": "Remove",
+  "actionPickDate": "Select date",
+  "noUpperLimit": "No upper limit",
+  "startTraining": "Start training",
+  "noMorePositions": "No more positions available.",
+  "positionProgress": "Position {current} / {total}",
+  "@positionProgress": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "blundersDetectedPct": "{pct}% blunders detected",
+  "@blundersDetectedPct": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      }
+    }
+  },
+  "wasThisMoveABlunder": "Was this move (arrow) a blunder?",
+  "yes": "Yes",
+  "no": "No",
+  "answerCorrectWasBlunder": "Correct · it was {kind, select, missed{a miss} other{your own mistake}}",
+  "@answerCorrectWasBlunder": {
+    "placeholders": {
+      "kind": {
+        "type": "String"
+      }
+    }
+  },
+  "answerCorrectNotBlunder": "Correct · it was not a blunder.",
+  "answerWrongWasBlunder": "Wrong · it was {kind, select, missed{a miss} other{your own mistake}}",
+  "@answerWrongWasBlunder": {
+    "placeholders": {
+      "kind": {
+        "type": "String"
+      }
+    }
+  },
+  "answerWrongNotBlunder": "Wrong · it was not a blunder.",
+  "wasMissedOpportunity": "It was a miss. ",
+  "wasOwnBlunder": "It was an own blunder. ",
+  "markedAsUnreviewedNote": "It has been marked as unreviewed.",
+  "markedAsReviewedNote": "It has been marked as reviewed.",
+  "endSession": "End session",
+  "actionContinue": "Continue",
+  "noPositionsFound": "No positions found with these criteria. Try changing the filters.",
+  "errorLoadingPositions": "Error loading positions: {error}",
+  "@errorLoadingPositions": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "sessionCompleted": "Session completed",
+  "positionsAnalyzed": "{count, plural, one{{count} position analyzed} other{{count} positions analyzed}}",
+  "@positionsAnalyzed": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "overallAccuracy": "Overall accuracy",
+  "positionsCount": "{count, plural, one{{count} position} other{{count} positions}}",
+  "@positionsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "blundersDetected": "Blunders detected",
+  "blundersRecognized": "{correct} of {shown, plural, one{{shown} blunder} other{{shown} blunders}} recognized",
+  "@blundersRecognized": {
+    "placeholders": {
+      "correct": {
+        "type": "int"
+      },
+      "shown": {
+        "type": "int"
+      }
+    }
+  },
+  "correctMoves": "Correct moves",
+  "correctMovesRecognized": "{correct} of {shown, plural, one{{shown} correct move} other{{shown} correct moves}} recognized",
+  "@correctMovesRecognized": {
+    "placeholders": {
+      "correct": {
+        "type": "int"
+      },
+      "shown": {
+        "type": "int"
+      }
+    }
+  },
+  "newSession": "New session",
+  "actionExit": "Exit",
+  "resultsMessageExcellent": "Excellent blunder recognition. Your patterns are well internalized.",
+  "resultsMessageGood": "Good job. Keep practicing and the patterns you missed will gradually sink in.",
+  "resultsMessageOnTrack": "You are on the right track. The blunders you did not recognize will come back in the review.",
+  "resultsMessageKeepPracticing": "This training helps identify patterns. With more practice your recognition will improve.",
+  "blunderTrainerTitle": "Blunder training",
+  "trainingProgress": "Training  {current}/{total}",
+  "@trainingProgress": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "training": "Training",
+  "trainingResults": "Training results",
+  "endTrainingQuestion": "End the training?",
+  "endTrainingBody": "A summary of the positions already answered will be shown.",
+  "actionCancel": "Cancel",
+  "actionFinish": "Finish",
+  "blunderTrainerIntro": "You will be shown positions from your own games. In each one you will see the move you played (orange arrow) and you will have to decide whether it was a blunder or not.\n\n50% of them will be real blunders and 50% correct moves, mixed randomly. After answering you can freely explore the position, use the engine and see the analysis.",
+  "preparingPositions": "Preparing positions…",
+  "setupAndStart": "Set up and start",
+  "seenTimes": "{count, plural, one{Seen once} other{Seen {count} times}}",
+  "@seenTimes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "correctTimes": "{count, plural, one{Correct once} other{Correct {count} times}}",
+  "@correctTimes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "successRate": "Success rate",
+  "loadingGames": "Loading games...",
+  "noGamesSaved": "No saved games",
+  "importNow": "Import now",
+  "importGames": "Import games",
+  "lichessUser": "Lichess username",
+  "typeYourUsername": "Type your username",
+  "otherOption": "Other...",
+  "typeTheUsername": "Type the username",
+  "errorLoadingAliases": "Error loading aliases: {error}",
+  "@errorLoadingAliases": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "mode": "Mode",
+  "modeNewer": "Most recent (newer)",
+  "modeOlder": "Oldest (older)",
+  "numberOfGames": "Number of games",
+  "startDateNotSelected": "Start date: not selected",
+  "startDateValue": "Start date: {date}",
+  "@startDateValue": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "endDateNotSelected": "End date: not selected",
+  "endDateValue": "End date: {date}",
+  "@endDateValue": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "usernameEmpty": "The username cannot be empty",
+  "bothDatesRequired": "You must specify both dates",
+  "actionImport": "Import",
+  "gameRated": "Rated",
+  "gameUnrated": "Unrated",
+  "sideWhite": "White",
+  "sideBlack": "Black",
+  "clock": "Clock",
+  "accuracy": "Accuracy",
+  "gameBadgeOwnBlunders": "{count, plural, one{{count} own blunder} other{{count} own blunders}}",
+  "@gameBadgeOwnBlunders": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "gameBadgeMissedOpportunities": "{count, plural, one{{count} miss} other{{count} misses}}",
+  "@gameBadgeMissedOpportunities": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "gameBadgeNoBlunders": "No blunders",
+  "gameBadgeUnreviewed": "{count} unreviewed",
+  "@gameBadgeUnreviewed": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "gameBadgeOpeningImprovements": "{count, plural, one{{count} opening improvement} other{{count} opening improvements}}",
+  "@gameBadgeOpeningImprovements": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noBlundersDetected": "No blunders detected",
+  "noOpeningImprovements": "No opening improvements detected",
+  "openingImprovements": "Opening improvements",
+  "reviewedSingle": "Reviewed",
+  "unreviewed": "Unreviewed",
+  "moreOptions": "More options",
+  "actionBack": "Back",
+  "noGamesImported": "No imported games",
+  "importGamesHint": "Import games from the previous screen\nto see your statistics.",
+  "errorLoadingStats": "Error loading statistics",
+  "byColor": "By color",
+  "resultWins": "Wins",
+  "winsDrawsLossesShort": "{wins} W  {draws} D  {losses} L",
+  "@winsDrawsLossesShort": {
+    "placeholders": {
+      "wins": {
+        "type": "int"
+      },
+      "draws": {
+        "type": "int"
+      },
+      "losses": {
+        "type": "int"
+      }
+    }
+  },
+  "summary": "Summary",
+  "reviewedGamesWithPct": "{count} reviewed ({pct})",
+  "@reviewedGamesWithPct": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "favoriteGamesCount": "{count, plural, one{{count} favorite} other{{count} favorites}}",
+  "@favoriteGamesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "resultDraws": "Draws",
+  "resultLosses": "Losses",
+  "byAlias": "By alias",
+  "results": "Results",
+  "winRatePct": "Wins %",
+  "trainerAnalyzing": "Analyzing …",
+  "trainerGreatPrediction": "Great prediction.",
+  "trainerGoodPrediction": "Good prediction (-{loss}).",
+  "@trainerGoodPrediction": {
+    "placeholders": {
+      "loss": {
+        "type": "String"
+      }
+    }
+  },
+  "trainerBetterMovesExist": "There are better moves (-{loss}).",
+  "@trainerBetterMovesExist": {
+    "placeholders": {
+      "loss": {
+        "type": "String"
+      }
+    }
+  },
+  "trainerGreatMove": "Great move.",
+  "trainerGoodMove": "Good move (-{loss}).",
+  "@trainerGoodMove": {
+    "placeholders": {
+      "loss": {
+        "type": "String"
+      }
+    }
+  },
+  "trainerStep1Prompt": "1: What does the opponent want? If it were their turn, what would they play?",
+  "trainerStep2Prompt": "2: What do I want? Without hanging any pieces!",
+  "trainerComputingOpponentMove": "Calculating the opponent move.",
+  "trainerGameOver": "Game over.",
+  "actionRestart": "Restart",
+  "arrows": "Show",
+  "habitTrainerTitle": "Habit training",
+  "actionAbandon": "Abandon",
+  "abandonGameTitle": "Abandon game",
+  "abandonGameBody": "Are you sure you want to abandon? You will be able to analyze the game later.",
+  "habitChooseColor": "Which color do you want to train habits with?",
+  "opponentLevel": "Opponent playing level",
+  "actionStart": "Start",
+  "homeGreeting": "Let's improve your chess by analyzing your games",
+  "homeSectionView": "View",
+  "homeBlunders": "Blunders",
+  "homeSectionTrain": "Train",
+  "homeBlunderTrainer": "Blunder trainer",
+  "homeOpeningTrainer": "Opening trainer",
+  "homeHabitTrainer": "Habit trainer",
+  "homeActionsLoadError": "Could not load the actions",
+  "filtersWithCount": "Filters ({count})",
+  "@filtersWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "openings": "Openings",
+  "selectPositionToAnalyze": "Select a position to analyze it",
+  "sortByImprovement": "By improvement",
+  "sortByOccurrences": "By occurrences",
+  "filterAll": "All",
+  "@filterAll": {
+    "description": "Option that disables a filter (feminine in Spanish: openings, speeds, phases)"
+  },
+  "speedRapid": "Rapid",
+  "speedClassical": "Classical",
+  "speed": "Speed",
+  "userColor": "User color",
+  "minimumGames": "Minimum games",
+  "noPositionsWithOpeningData": "No positions with opening data",
+  "openingMoveTitle": "Opening — {move} ({color})",
+  "@openingMoveTitle": {
+    "placeholders": {
+      "move": {
+        "type": "String"
+      },
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "errorGeneric": "Error",
+  "backToGame": "Back to the game",
+  "noGamesForPosition": "No games found for this position",
+  "errorApplyingOpponentMove": "Error applying the opponent move.",
+  "openingTrainerTitle": "Opening training",
+  "positionStatistics": "Statistics for this position",
+  "loadingStatistics": "Loading statistics…",
+  "opponentThinking": "The opponent is thinking…",
+  "noLichessStatsForMove": "No Lichess statistics for the move",
+  "moveOpponent": "Move opponent",
+  "notTheBestMove": "It is not the best move",
+  "noLichessStatsForYourMove": "No Lichess statistics for your move.",
+  "playedMostWinningLine": "You played the line with the most wins",
+  "playedGoodWinRateLine": "You played a line with a good win rate",
+  "playedNotTopWinning": "Your move is not among the highest-winning ones",
+  "yourTurnBestMove": "Your turn — what is the best move?",
+  "noLichessDataForPosition": "No Lichess data for this position.",
+  "endOfOpeningTree": "You have reached the end of the opening tree.",
+  "backToMenu": "Back to the menu",
+  "playFromHere": "Play from here",
+  "openingHistory": "History: seen {seen, plural, one{{seen} time} other{{seen} times}} · Success rate {pct} ({correct}/{seen})",
+  "@openingHistory": {
+    "placeholders": {
+      "seen": {
+        "type": "int"
+      },
+      "pct": {
+        "type": "String"
+      },
+      "correct": {
+        "type": "int"
+      }
+    }
+  },
+  "importFetchingList": "Fetching game list...",
+  "importingGames": "Importing games: {count}/{total}",
+  "@importingGames": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "importedGamesAnalyzingOpenings": "{count, plural, one{Imported {count} game} other{Imported {count} games}}{dates}. Analyzing openings",
+  "@importedGamesAnalyzingOpenings": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "dates": {
+        "type": "String"
+      }
+    }
+  },
+  "importedGames": "{count, plural, one{Imported {count} game} other{Imported {count} games}}{dates}.",
+  "@importedGames": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "dates": {
+        "type": "String"
+      }
+    }
+  },
+  "analyzingOpenings": "Analyzing openings: {count}/{total}",
+  "@analyzingOpenings": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "openingsAnalyzedIn": "Opening analysis done for {count, plural, one{{count} game} other{{count} games}}.",
+  "@openingsAnalyzedIn": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "datesFromTo": " from {first} to {last}",
+  "@datesFromTo": {
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      }
+    }
+  },
+  "actionPrevious": "Previous",
+  "actionNext": "Next",
+  "noItems": "No items",
+  "selectItemForDetail": "Select an item to see the detail",
+  "flipBoard": "Flip board",
+  "hideSolution": "Hide solution",
+  "showSolution": "Show solution",
+  "disableEngine": "Disable engine",
+  "enableEngine": "Enable engine",
+  "viewOnLichess": "View on Lichess",
+  "trainFromHere": "Train from here",
+  "couldNotOpenLichess": "Could not open Lichess",
+  "backToPosition": "Back to the position",
+  "engineStarting": "Starting engine…",
+  "engineAnalyzing": "Analyzing…",
+  "lossMate": "mate",
+  "@lossMate": {
+    "description": "Loss label when the move walks into a forced mate (lowercase, inline)"
+  },
+  "lossMateMissed": "missed mate",
+  "@lossMateMissed": {
+    "description": "Loss label when the move let a forced mate slip (lowercase, inline)"
+  },
+  "openingMoveInfo": "{moveSan} was played {timesPlayed} times out of a total of {totalGames} ({playedPct}%). {winPct}% win rate ({winPctBefore}% before (difference {winPctDiff}%)).",
+  "@openingMoveInfo": {
+    "placeholders": {
+      "moveSan": {
+        "type": "String"
+      },
+      "timesPlayed": {
+        "type": "String"
+      },
+      "totalGames": {
+        "type": "String"
+      },
+      "playedPct": {
+        "type": "int"
+      },
+      "winPct": {
+        "type": "int"
+      },
+      "winPctBefore": {
+        "type": "int"
+      },
+      "winPctDiff": {
+        "type": "int"
+      }
+    }
+  },
+  "tagCategoryOrigin": "Blunder origin",
+  "tagCategoryMaterialLoss": "Material loss",
+  "tagCategoryAdvantage": "Position before the move",
+  "tagCategoryThinkTime": "Thinking time",
+  "tagCategoryTacticalTheme": "Tactical theme",
+  "tagCategoryEndgameType": "Endgame type",
+  "tagGroupMotifs": "Basic motifs",
+  "tagGroupAdvanced": "Advanced motifs",
+  "tagGroupMates": "Mates",
+  "tagGroupMateThemes": "Mate patterns",
+  "tagGroupSpecialMoves": "Special moves",
+  "tagGroupNotEmitted": "Not emitted",
+  "tagOriginOwn": "Own blunder",
+  "missedOpportunity": "Miss",
+  "unclassified": "Unclassified",
+  "tagLossInOneMove": "1 move",
+  "tagLossInTwoMoves": "2 moves",
+  "tagLossInThreeMoves": "3 moves",
+  "tagLossNone": "No loss",
+  "undetermined": "Undetermined",
+  "tagAdvantageClearlyWinning": "Clearly winning",
+  "tagAdvantageBetter": "Better",
+  "tagAdvantageEqual": "Equal",
+  "tagAdvantageWorse": "Worse",
+  "tagAdvantageClearlyLosing": "Clearly losing",
+  "tagClockCritical": "Time trouble",
+  "tagClockLow": "Low on time",
+  "tagClockComfortable": "Plenty of time",
+  "tagThinkInstant": "Instant move",
+  "tagThinkNormal": "Normal time",
+  "tagThinkLong": "Long think",
+  "tagTacticalAdvancedPawn": "Advanced pawn",
+  "tagTacticalAttackingF2F7": "Attacking f2/f7",
+  "tagTacticalCapturingDefender": "Capturing the defender",
+  "tagTacticalDiscoveredAttack": "Discovered attack",
+  "tagTacticalDoubleCheck": "Double check",
+  "tagTacticalExposedKing": "Exposed king",
+  "tagTacticalFork": "Fork",
+  "tagTacticalHangingPiece": "Hanging piece",
+  "tagTacticalKingsideAttack": "Kingside attack",
+  "tagTacticalPin": "Pin",
+  "tagTacticalQueensideAttack": "Queenside attack",
+  "tagTacticalSacrifice": "Sacrifice",
+  "tagTacticalSkewer": "Skewer",
+  "tagTacticalTrappedPiece": "Trapped piece",
+  "tagTacticalAttraction": "Attraction",
+  "tagTacticalClearance": "Clearance",
+  "tagTacticalCollinearMove": "Collinear move",
+  "tagTacticalDefensiveMove": "Defensive move",
+  "tagTacticalDeflection": "Deflection",
+  "tagTacticalInterference": "Interference",
+  "tagTacticalIntermezzo": "Intermezzo",
+  "tagTacticalQuietMove": "Quiet move",
+  "tagTacticalXRayAttack": "X-ray attack",
+  "tagTacticalMate": "Mate",
+  "tagTacticalMateIn1": "Mate in 1",
+  "tagTacticalMateIn2": "Mate in 2",
+  "tagTacticalMateIn3": "Mate in 3",
+  "tagTacticalMateIn4": "Mate in 4",
+  "tagTacticalMateIn5": "Mate in 5",
+  "tagTacticalAnastasiaMate": "Anastasia's mate",
+  "tagTacticalArabianMate": "Arabian mate",
+  "tagTacticalBackRankMate": "Back rank mate",
+  "tagTacticalBodenMate": "Boden's mate",
+  "tagTacticalDoubleBishopMate": "Double bishop mate",
+  "tagTacticalDovetailMate": "Dovetail mate",
+  "tagTacticalHookMate": "Hook mate",
+  "tagTacticalSmotheredMate": "Smothered mate",
+  "tagTacticalCastling": "Castling",
+  "tagTacticalEnPassant": "En passant",
+  "tagTacticalPromotion": "Promotion",
+  "tagTacticalUnderPromotion": "Underproduction",
+  "tagTacticalZugzwang": "Zugzwang",
+  "tagTacticalAdvantage": "Advantage",
+  "tagTacticalCrushing": "Crushing",
+  "tagTacticalEquality": "Equality",
+  "tagTacticalLong": "Long",
+  "tagTacticalOneMove": "One-move",
+  "tagTacticalShort": "Short",
+  "tagTacticalVeryLong": "Very long",
+  "tagTacticalUnclassified": "No theme detected",
+  "tagEndgameBishop": "Bishop endgame",
+  "tagEndgameKnight": "Knight endgame",
+  "tagEndgamePawn": "Pawn endgame",
+  "tagEndgameQueen": "Queen endgame",
+  "tagEndgameQueenRook": "Queen and rook endgame",
+  "tagEndgameRook": "Rook endgame",
+  "tagEndgameUnclassified": "No endgame detected",
+  "tagShortOriginOwn": "Blunder",
+  "tagShortLossInOneMove": "In 1",
+  "tagShortLossInTwoMoves": "In 2",
+  "tagShortLossInThreeMoves": "In 3",
+  "tagShortAdvantageClearlyWinning": "Winning",
+  "tagShortClockCritical": "Trouble",
+  "tagShortThinkInstant": "Instant",
+  "lossValue": "Loss: {loss}",
+  "@lossValue": {
+    "placeholders": {
+      "loss": {
+        "type": "String"
+      }
+    }
+  },
+  "timeAfterMove": "Time after move: {time}",
+  "@timeAfterMove": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "commentLabel": "Comment:",
+  "suggestedVariationLabel": "Suggested variation:",
+  "reviewedFilterAll": "All",
+  "reviewedFilterNew": "Not trained",
+  "phaseMiddlegame": "Middlegame",
+  "phaseEndgame": "Endgame",
+  "filtersAndSort": "Filters and sort",
+  "accuracyValue": "Accuracy {value}",
+  "@accuracyValue": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "optimalMovePct": "Optimal move  {pct}%",
+  "@optimalMovePct": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "pctWinShort": "%Win",
+  "pctDrawShort": "%Draw",
+  "pctLossShort": "%Lose",
+  "chooseColorToTrain": "Which color do you want to train with?",
+  "cpDifference": "Difference: {delta} cp",
+  "@cpDifference": {
+    "placeholders": {
+      "delta": {
+        "type": "String"
+      }
+    }
+  },
+  "errorLichessRateLimit": "You have reached the Lichess request limit. Try again in a minute.",
+  "errorLichessWaitSeconds": "{count, plural, one{Wait {count} more second before trying again.} other{Wait {count} more seconds before trying again.}}",
+  "@errorLichessWaitSeconds": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errorImportTooMany": "You cannot import more than {max} games at once. Reduce the number of games or the date range.",
+  "@errorImportTooMany": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "errorLichessNotFound": "User not found on Lichess.",
+  "errorLichessApi": "Could not contact Lichess. Check your connection and try again.",
+  "onlyAnalyzedNote": "Only games analyzed on Lichess are imported. Maximum: {max}",
+  "@onlyAnalyzedNote": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "trendsTitle": "Error trends",
+  "trendsMenuLabel": "Trends",
+  "trendsScopeAll": "All",
+  "trendsComparing": "Latest {current} errors vs the previous {previous}",
+  "@trendsComparing": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "previous": {
+        "type": "int"
+      }
+    }
+  },
+  "trendsColumnNow": "Now",
+  "trendsColumnBefore": "Before",
+  "trendsColumnChange": "Change",
+  "trendsEmpty": "No errors to compare yet.",
+  "trendsSmallSample": "Small sample: it cannot be compared with the previous period yet.",
+  "trendsMultiValued": "An error can have several types, so the percentages may add up to more than 100%.",
+  "analyzing": "Analyzing your chess...",
+  "homeForYou": "For you",
+  "homeSectionTrainSubtitle": "Practice with your own mistakes or fix habits",
+  "homeSectionViewSubtitle": "Browse your games and mistakes",
+  "homeViewGames": "Games viewer",
+  "homeViewBlunders": "Blunders viewer",
+  "homeViewOpenings": "Openings viewer",
+  "homeActionTrain": "Train",
+  "homeActionViewErrors": "View errors",
+  "homeActionImport": "Import games",
+  "errorActionsTitle": "Selected errors",
+  "trendsTapToTrainOrView": "Tap a tag to train it or view its errors.",
+  "trendsTapToView": "Tap a tag to view its errors.",
+  "blunderTrainerNoGames": "You have no imported games yet. Import some to train with your own mistakes.",
+  "clearFilters": "Clear filters",
+  "appTagline": "Improve your chess",
+  "aboutCredits": "Games from Lichess. Analysis powered by Stockfish and Lc0. Maia networks by the University of Toronto CSSLab.",
+  "aboutSourceCode": "Source code (AGPL-3.0)"
+,
+  "success": "¡Correct!"
+,
+  "yourTurn": "Your turn — what's the best move?"
+}

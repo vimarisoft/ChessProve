@@ -1,0 +1,23 @@
+ChessProve turns the mistakes in your Lichess games into training.
+
+Import your games, already analyzed by Lichess, and ChessProve looks at all of them together instead of one at a time. It finds your blunders and missed opportunities, groups them by type of error and gives you exercises built from your own positions.
+
+WHAT YOU CAN DO
+• Import your Lichess games: the latest ones, the oldest ones or a date range.
+• Blunder Review: browse every blunder across your games, filter them, open the position and mark it as reviewed.
+• Blunder Trainer: positions from your own games. Decide whether the move you played was a blunder, or find the better move you missed.
+• Habit Trainer: practice good thinking habits move by move against the built-in Stockfish and Lc0 engines, such as asking "What does the opponent want?".
+• Statistics: see which kinds of errors you make most and how they evolve.
+• Smart suggestions: the home screen points you to what to train next, based on your most recent errors.
+• Phones and tablets: a two-column layout on large screens, dark and light themes, English and Spanish.
+
+PRIVATE BY DESIGN
+There is no account and no sign-up. Your games and results are stored only on your device. The app connects to the public Lichess API to download your games, and nothing else is sent anywhere. Read the privacy policy in the source repository.
+
+BETA
+This is an early version. Local data may be erased when the app updates, so you might have to import your games again. Bug reports and ideas are welcome in the repository.
+
+OPEN SOURCE
+The source code is available at https://github.com/vimarisoft/ChessProve
+
+ChessProve is an independent project and is not affiliated with Lichess.

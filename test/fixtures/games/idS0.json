@@ -1,0 +1,649 @@
+{
+    "id": "idS0",
+    "rated": true,
+    "variant": "standard",
+    "speed": "blitz",
+    "perf": "blitz",
+    "createdAt": 1705797475918,
+    "lastMoveAt": 1705797681412,
+    "status": "resign",
+    "source": "arena",
+    "players": {
+        "white": {
+            "user": {
+                "name": "p1",
+                "title": "GM",
+                "id": "p1"
+            },
+            "rating": 2645,
+            "ratingDiff": -38,
+            "analysis": {
+                "inaccuracy": 3,
+                "mistake": 7,
+                "blunder": 4,
+                "acpl": 61
+            }
+        },
+        "black": {
+            "user": {
+                "name": "p2",
+                "id": "p2"
+            },
+            "rating": 2001,
+            "ratingDiff": 11,
+            "analysis": {
+                "inaccuracy": 5,
+                "mistake": 2,
+                "blunder": 2,
+                "acpl": 40
+            }
+        }
+    },
+    "winner": "black",
+    "opening": {
+        "eco": "D02",
+        "name": "Queen's Pawn Game: Zukertort Variation",
+        "ply": 3
+    },
+    "moves": "d4 d5 Nf3 Bf5 Bf4 e6 c4 f6 Nc3 Nc6 cxd5 exd5 Qb3 Nge7 Rc1 Qd7 e3 g5 Bg3 h5 h4 g4 Nd2 a6 Na4 Ng6 Nc5 Bxc5 Rxc5 Nge7 Qxb7 Rb8 Qxc7 Qxc7 Bxc7 Rxb2 Bxa6 Rxa2 Be2 Kd7 Bf4 Rha8 Nb3 Rb2 Nc1 Ra1 O-O Rxc1 Rfxc1 Rxe2 g3 Be4 Rb5 Ke6 Rb6 Kf5 Kf1 Bd3 Kg1 Be4 Kf1 Bd3 Rb3 Ba6 Ra3 Ra2+ Rxa6 Rxa6 Rb1 Ra2 Kg2 Ng6 Rb6 Nce7 Rb8 Nxf4+ gxf4 Ng6 Rg8 Nxh4+ Kg3 Ng6 Rd8 h4+ Kg2 h3+ Kg3 Ra1 Rxd5+ Ke4 Rh5 Rg1+ Kh2 Rg2+ Kh1 Rxf2 f5 Rf1+ Kh2 Rf2+ Kg1 Rg2+ Kf1 Ne7 Rh6 Nxf5 Rxf6 Nxe3+ Ke1 h2 Rh6 Rg1+",
+    "clocks": [
+        9003,
+        18003,
+        8891,
+        18003,
+        8819,
+        17931,
+        8763,
+        17931,
+        8651,
+        17835,
+        8515,
+        17835,
+        8435,
+        17419,
+        8355,
+        17291,
+        8283,
+        17179,
+        8179,
+        17179,
+        8131,
+        17083,
+        8091,
+        16867,
+        8003,
+        16803,
+        7331,
+        16619,
+        7331,
+        16203,
+        7011,
+        15963,
+        6907,
+        15963,
+        6811,
+        15963,
+        6659,
+        15843,
+        6139,
+        15347,
+        5947,
+        15195,
+        5803,
+        14979,
+        5659,
+        14811,
+        5539,
+        14291,
+        5539,
+        14243,
+        5451,
+        14059,
+        5323,
+        13891,
+        5155,
+        13347,
+        4939,
+        13075,
+        4763,
+        12963,
+        4635,
+        12803,
+        4235,
+        12147,
+        4107,
+        11971,
+        3899,
+        11971,
+        3771,
+        11587,
+        3699,
+        11363,
+        3619,
+        11251,
+        3483,
+        11171,
+        3483,
+        11139,
+        3339,
+        10971,
+        3251,
+        10971,
+        3155,
+        10915,
+        3035,
+        10411,
+        2915,
+        10315,
+        2787,
+        10155,
+        2579,
+        9955,
+        2475,
+        9955,
+        2451,
+        9691,
+        2323,
+        9179,
+        2203,
+        9179,
+        2075,
+        9099,
+        1987,
+        9099,
+        1723,
+        9099,
+        1667,
+        9011,
+        1635,
+        8819,
+        1531,
+        8684,
+        1455
+    ],
+    "analysis": [
+        {
+            "eval": 15
+        },
+        {
+            "eval": 27
+        },
+        {
+            "eval": 28
+        },
+        {
+            "eval": 49
+        },
+        {
+            "eval": 20
+        },
+        {
+            "eval": 26
+        },
+        {
+            "eval": 12
+        },
+        {
+            "eval": 89,
+            "best": "d5c4",
+            "variation": "dxc4 Nbd2 Nf6 Nxc4 Bd6 Nfe5 O-O a3 Qe7 Rc1",
+            "judgment": {
+                "name": "Inaccuracy",
+                "comment": "Inaccuracy. dxc4 was best."
+            }
+        },
+        {
+            "eval": 96
+        },
+        {
+            "eval": 157
+        },
+        {
+            "eval": 91
+        },
+        {
+            "eval": 87
+        },
+        {
+            "eval": 74
+        },
+        {
+            "eval": 91
+        },
+        {
+            "eval": 78
+        },
+        {
+            "eval": 168,
+            "best": "c6a5",
+            "variation": "Na5 Qa4+ c6 e3 h5 Bg3 b5 Bxb5 cxb5 Nxb5 Nec6 Rxc6 Nxc6 Nc7+",
+            "judgment": {
+                "name": "Inaccuracy",
+                "comment": "Inaccuracy. Na5 was best."
+            }
+        },
+        {
+            "eval": 158
+        },
+        {
+            "eval": 147
+        },
+        {
+            "eval": 143
+        },
+        {
+            "eval": 157
+        },
+        {
+            "eval": 153
+        },
+        {
+            "eval": 159
+        },
+        {
+            "eval": 157
+        },
+        {
+            "eval": 268,
+            "best": "e8f7",
+            "variation": "Kf7 Bb5",
+            "judgment": {
+                "name": "Inaccuracy",
+                "comment": "Inaccuracy. Kf7 was best."
+            }
+        },
+        {
+            "eval": 95,
+            "best": "b3b7",
+            "variation": "Qxb7 Ra7 Qb3 Nd8 Be2 Rb7 Qd1 Ne6 Nb3 a5 O-O Bh6 Qd2 a4",
+            "judgment": {
+                "name": "Mistake",
+                "comment": "Mistake. Qxb7 was best."
+            }
+        },
+        {
+            "eval": 568,
+            "best": "b7b6",
+            "variation": "b6 Nc3 Kf7 Be2 Bh6 O-O Be6 Rfd1 f5 Nf1 f4 Bxf4 Bxf4 exf4",
+            "judgment": {
+                "name": "Blunder",
+                "comment": "Blunder. b6 was best."
+            }
+        },
+        {
+            "eval": 201,
+            "best": "b3b7",
+            "variation": "Qxb7 Rb8 Qxc6 Qxc6 Rxc6 Bd7 Rxa6 Kf7 b3 f5 Kd1 f4 Bxf4 Nxf4",
+            "judgment": {
+                "name": "Blunder",
+                "comment": "Blunder. Qxb7 was best."
+            }
+        },
+        {
+            "eval": 196
+        },
+        {
+            "eval": 195
+        },
+        {
+            "eval": 196
+        },
+        {
+            "eval": 172
+        },
+        {
+            "eval": 167
+        },
+        {
+            "eval": -4,
+            "best": "b7a6",
+            "variation": "Qxa6",
+            "judgment": {
+                "name": "Blunder",
+                "comment": "Blunder. Qxa6 was best."
+            }
+        },
+        {
+            "eval": 0
+        },
+        {
+            "eval": -3
+        },
+        {
+            "eval": 0
+        },
+        {
+            "eval": -1
+        },
+        {
+            "eval": 0
+        },
+        {
+            "eval": 0
+        },
+        {
+            "eval": 11
+        },
+        {
+            "eval": 4
+        },
+        {
+            "eval": 4
+        },
+        {
+            "eval": 3
+        },
+        {
+            "eval": 5
+        },
+        {
+            "eval": 0
+        },
+        {
+            "eval": 0
+        },
+        {
+            "eval": -17
+        },
+        {
+            "eval": -18
+        },
+        {
+            "eval": -22
+        },
+        {
+            "eval": -21
+        },
+        {
+            "eval": -180,
+            "best": "c5b5",
+            "variation": "Rb5 Bg6 Rb7+ Ke6 Rb6 Be8 Bc7 Kd7 Bg3 Rd2 Ra1 Bg6 Rb7+ Ke6",
+            "judgment": {
+                "name": "Mistake",
+                "comment": "Mistake. Rb5 was best."
+            }
+        },
+        {
+            "eval": -134
+        },
+        {
+            "eval": -139
+        },
+        {
+            "eval": -86
+        },
+        {
+            "eval": -95
+        },
+        {
+            "eval": -94
+        },
+        {
+            "eval": -279,
+            "best": "f4d6",
+            "variation": "Bd6 Ra2 Bc5 Kg6 Kf1 Bd3+ Kg1 Ra8 Bd6 Ra7 Bc5 Ra2 Bd6 Ra8",
+            "judgment": {
+                "name": "Blunder",
+                "comment": "Blunder. Bd6 was best."
+            }
+        },
+        {
+            "eval": -289
+        },
+        {
+            "eval": -265
+        },
+        {
+            "eval": -110,
+            "best": "c6a5",
+            "variation": "Na5",
+            "judgment": {
+                "name": "Mistake",
+                "comment": "Mistake. Na5 was best."
+            }
+        },
+        {
+            "eval": -253,
+            "best": "f4d6",
+            "variation": "Bd6 Kg6",
+            "judgment": {
+                "name": "Mistake",
+                "comment": "Mistake. Bd6 was best."
+            }
+        },
+        {
+            "eval": -253
+        },
+        {
+            "eval": -478,
+            "best": "f1g1",
+            "variation": "Kg1",
+            "judgment": {
+                "name": "Mistake",
+                "comment": "Mistake. Kg1 was best."
+            }
+        },
+        {
+            "eval": -145,
+            "best": "e2c2",
+            "variation": "Rc2+ Rxd3 Rxc1+ Kg2 Ng6 Ra3 Nxf4+ gxf4 Kg6 f5+ Kxf5 Ra6 Rc3 Ra8",
+            "judgment": {
+                "name": "Blunder",
+                "comment": "Blunder. Rc2+ was best."
+            }
+        },
+        {
+            "eval": -505,
+            "best": "f1g1",
+            "variation": "Kg1 Bc4 Rb7 Ke6 Rb6 Ra2 Bc7 Ra7 Bb8 Ra8 Bc7 Ra2 Rbb1 Kf7",
+            "judgment": {
+                "name": "Blunder",
+                "comment": "Blunder. Kg1 was best."
+            }
+        },
+        {
+            "eval": -505
+        },
+        {
+            "eval": -487
+        },
+        {
+            "eval": -499
+        },
+        {
+            "eval": -508
+        },
+        {
+            "eval": -395,
+            "best": "f5e4",
+            "variation": "Ke4 Kg2 Nf5 Rb3 Nce7 Rb1 Rc6 Rb2 Nc8 Kf1 Ncd6 Bxd6 Nxd6 Ke2",
+            "judgment": {
+                "name": "Inaccuracy",
+                "comment": "Inaccuracy. Ke4 was best."
+            }
+        },
+        {
+            "eval": -487
+        },
+        {
+            "eval": -406
+        },
+        {
+            "eval": -556,
+            "best": "f4h6",
+            "variation": "Bh6 Ra8 Rb7 Ra6 Rd7 Nb4 Bg7 Ke4 Rf7 Nc2 Kf1 Kf3 Rxf6+ Rxf6",
+            "judgment": {
+                "name": "Inaccuracy",
+                "comment": "Inaccuracy. Bh6 was best."
+            }
+        },
+        {
+            "eval": -371,
+            "best": "g6f4",
+            "variation": "Nxf4+ gxf4 Ne7 Rb7 Ng6 Kg3 Nxh4 Kxh4 Rxf2 Rh7 Rh2+ Kg3 Rh3+ Kf2",
+            "judgment": {
+                "name": "Inaccuracy",
+                "comment": "Inaccuracy. Nxf4+ was best."
+            }
+        },
+        {
+            "eval": -570,
+            "best": "f4b8",
+            "variation": "Bb8 Rc2 Ba7 Nc6 Rb7 Nf8 Bc5 Ne6 Be7 Na5 Rd7 Nc4 Rxd5+ Kg6",
+            "judgment": {
+                "name": "Inaccuracy",
+                "comment": "Inaccuracy. Bb8 was best."
+            }
+        },
+        {
+            "eval": -554
+        },
+        {
+            "eval": -545
+        },
+        {
+            "eval": -501
+        },
+        {
+            "eval": -1115,
+            "best": "g2g3",
+            "variation": "Kg3 Ra3 Rd8 Nxf4 Kh2 Nd3 Rxd5+ Kg6 e4 Ra2 e5 Rxf2+ Kg1 Nf4",
+            "judgment": {
+                "name": "Mistake",
+                "comment": "Mistake. Kg3 was best."
+            }
+        },
+        {
+            "eval": -1061
+        },
+        {
+            "mate": -11,
+            "best": "g2f1",
+            "variation": "Kf1 Ke4 f5 Kf3 Ke1 Ng2+ Kd1 Rxf2 Kc1 g3 e4 dxe4 Rc8 e3",
+            "judgment": {
+                "name": "Inaccuracy",
+                "comment": "Checkmate is now unavoidable. Kf1 was best."
+            }
+        },
+        {
+            "eval": -857,
+            "best": "h4f3",
+            "variation": "Nf3 Rh8 h4+ Rxh4 Nxh4 Kxh4 Rxf2 Kg3 Rf3+ Kg2 Rxe3 Kf2 Kxf4 Kg2",
+            "judgment": {
+                "name": "Mistake",
+                "comment": "Lost forced checkmate sequence. Nf3 was best."
+            }
+        },
+        {
+            "mate": -11,
+            "best": "g3g2",
+            "variation": "Kg2 Nh4+ Kf1 Ke4 Rc8 Kf3 Ke1 Rxf2 Kd1 g3 Kc1 Nf5 e4 dxe4",
+            "judgment": {
+                "name": "Mistake",
+                "comment": "Checkmate is now unavoidable. Kg2 was best."
+            }
+        },
+        {
+            "mate": -11
+        },
+        {
+            "eval": -792
+        },
+        {
+            "eval": -788
+        },
+        {
+            "eval": -769
+        },
+        {
+            "eval": -827
+        },
+        {
+            "eval": -1060
+        },
+        {
+            "eval": -856
+        },
+        {
+            "mate": -9,
+            "best": "f4f5",
+            "variation": "f5 Ne7",
+            "judgment": {
+                "name": "Mistake",
+                "comment": "Checkmate is now unavoidable. f5 was best."
+            }
+        },
+        {
+            "mate": -8
+        },
+        {
+            "mate": -8
+        },
+        {
+            "mate": -7
+        },
+        {
+            "mate": -7
+        },
+        {
+            "mate": -6
+        },
+        {
+            "mate": -6
+        },
+        {
+            "mate": -8
+        },
+        {
+            "mate": -8
+        },
+        {
+            "mate": -8
+        },
+        {
+            "mate": -8
+        },
+        {
+            "mate": -8
+        },
+        {
+            "mate": -8
+        },
+        {
+            "mate": -18
+        },
+        {
+            "mate": -5
+        },
+        {
+            "mate": -4
+        },
+        {
+            "mate": -4
+        },
+        {
+            "mate": -3
+        },
+        {
+            "mate": -3
+        },
+        {
+            "mate": -3
+        },
+        {
+            "mate": -3
+        },
+        {
+            "mate": -8
+        }
+    ],
+    "clock": {
+        "initial": 180,
+        "increment": 0,
+        "totalTime": 180
+    },
+    "division": {
+        "middle": 18,
+        "end": 67
+    }
+}

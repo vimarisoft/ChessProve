@@ -1,0 +1,119 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# ------------------------------------------------------------------
+# 1. Get the files that are staged for commit
+# ------------------------------------------------------------------
+STAGED=$(git diff --cached --name-only --diff-filter=ACM)
+[ -z "$STAGED" ] && exit 0
+
+DART_FILES=$(echo "$STAGED" | grep -E '\.dart$' || true)
+
+# ------------------------------------------------------------------
+# 2. Apply automated fixes and format Dart files
+# ------------------------------------------------------------------
+if [ -n "$DART_FILES" ] && command -v dart >/dev/null 2>&1; then
+  echo "[pre-commit] Applying automated fixes with 'dart fix --apply'..."
+  # Apply fixes only to the staged files
+  echo "$DART_FILES" | xargs dart fix --apply || true
+
+  echo "[pre-commit] Formatting Dart files..."
+  echo "$DART_FILES" | xargs dart format
+  echo "$DART_FILES" | xargs git add
+else
+  echo "[pre-commit] No staged Dart files or 'dart' not found in PATH. Skipping fix/format."
+fi
+
+# ------------------------------------------------------------------
+# 3. Strict static analysis (fails on infos & warnings)
+# ------------------------------------------------------------------
+# This ensures that the commit is blocked if there is ANY problem
+# reported by the analyzer, just like the VS Code "Problems" panel.
+if [ -n "$DART_FILES" ] && command -v flutter >/dev/null 2>&1; then
+  echo "[pre-commit] Running strict static analysis (fatal-infos, fatal-warnings)..."
+  if ! flutter analyze --fatal-infos --fatal-warnings; then
+    echo ""
+    echo "[pre-commit] ❌ BLOCKED: Static analysis found issues (infos/warnings/errors)." >&2
+    echo "  Fix the issues reported by 'flutter analyze' and try again." >&2
+    exit 1
+  fi
+elif [ -n "$DART_FILES" ] && command -v dart >/dev/null 2>&1; then
+  echo "[pre-commit] Running strict static analysis with 'dart analyze'..."
+  if ! dart analyze --fatal-infos --fatal-warnings; then
+    echo ""
+    echo "[pre-commit] ❌ BLOCKED: Static analysis found issues." >&2
+    exit 1
+  fi
+fi
+
+# ------------------------------------------------------------------
+# 4. Forbidden patterns (general + personal)
+# ------------------------------------------------------------------
+DENY_PATTERNS=(
+  # Lichess API tokens (lip_ + 32 chars)
+  'lip_[A-Za-z0-9]{32}'
+  # GitHub tokens (PAT, OAuth, etc.)
+  'ghp_[A-Za-z0-9]{36}'
+  'gho_[A-Za-z0-9]{36}'
+  'ghu_[A-Za-z0-9]{36}'
+  'ghs_[A-Za-z0-9]{36}'
+  # AWS Access Keys
+  'AKIA[0-9A-Z]{16}'
+  'aws_secret_access_key[[:space:]]*=[[:space:]]*[A-Za-z0-9/+=]{40}'
+  # Private SSH/PGP keys
+  'BEGIN (RSA|DSA|EC|OPENSSH|PRIVATE) KEY'
+  # Hardcoded passwords in assignments
+  '(?i)password[[:space:]]*=[[:space:]]*[^[:space:]"'\'']+'
+  # Generic API keys (prefix + long string)
+  '(?i)api[_-]?key[[:space:]]*[:=][[:space:]]*[A-Za-z0-9_\-]{20,}'
+)
+
+# Personal patterns from a file outside the repository
+PERSONAL_PATTERNS_FILE="$(git rev-parse --git-dir)/info/personal-patterns.txt"
+PERSONAL_PATTERNS=()
+if [ -f "$PERSONAL_PATTERNS_FILE" ]; then
+  while IFS= read -r line; do
+    [[ -z "$line" || "$line" =~ ^[[:space:]]*# ]] && continue
+    PERSONAL_PATTERNS+=("$line")
+  done < "$PERSONAL_PATTERNS_FILE"
+else
+  echo "[pre-commit] Warning: $PERSONAL_PATTERNS_FILE not found. Only general patterns will be checked."
+fi
+
+ALL_PATTERNS=("${DENY_PATTERNS[@]}" "${PERSONAL_PATTERNS[@]}")
+
+FOUND_PATTERN=0
+for file in $STAGED; do
+  [ -f "$file" ] || continue
+  for pattern in "${ALL_PATTERNS[@]}"; do
+    if grep -nE "$pattern" "$file" >/dev/null 2>&1; then
+      echo ""
+      echo "[pre-commit] ❌ BLOCKED: Pattern '$pattern' found in $file" >&2
+      grep -nE "$pattern" "$file" | head -3 | sed 's/^/    /' >&2
+      FOUND_PATTERN=1
+    fi
+  done
+done
+
+if [ "$FOUND_PATTERN" -eq 1 ]; then
+  echo ""
+  echo "[pre-commit] Commit blocked due to forbidden patterns." >&2
+  echo "  To bypass (use with caution): git commit --no-verify" >&2
+  exit 1
+fi
+# 5. Spell checking (same configuration as CI)
+if command -v npm >/dev/null 2>&1; then
+  echo "[pre-commit] Running spell checker..."
+  if ! echo "$STAGED" | tr '\n' '\0' | xargs -0 tool/spellcheck.sh; then
+    echo ""
+    echo "[pre-commit] ❌ BLOCKED: Spelling errors found." >&2
+    echo "  Add legitimate words to 'cSpell.words' in .vscode/settings.json." >&2
+    exit 1
+  fi
+else
+  echo "[pre-commit] 'npm' not found. Install Node.js to enable spell check."
+fi
+echo "[pre-commit] ✅ All checks passed. Commit allowed."
+exit 0
+echo "[pre-commit] ✅ All checks passed. Commit allowed."
+exit 0

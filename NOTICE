@@ -1,0 +1,10 @@
+ChessProve
+Copyright (C) 2026 Vimarisoft
+Licensed under the GNU Affero General Public License v3.0 (AGPL-3.0-only).
+
+Third-party components:
+- Stockfish (GPL-3.0), via the multistockfish package.
+- Lc0 (GPL-3.0), via the lc0 package.
+- dartchess and chessground (GPL-3.0), by the Lichess project.
+- chess_line_tagger (AGPL-3.0, Vimarisoft), derived from lichess-puzzler (AGPL-3.0).
+- Maia networks, by the University of Toronto CSSLab.

@@ -1,0 +1,73 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.50.3
+          channel: stable
+          cache: true
+
+      - run: flutter pub get
+      - run: dart run build_runner build 
+
+      # 1. Formatting check (fails if files are not formatted)
+      - name: Check Dart formatting
+        run: dart format --output=none --set-exit-if-changed .
+
+      # 2. Automated fixes check (fails if any fix is still pending)
+      - name: Check for pending automated fixes
+        run: |
+          dart fix --apply
+          if ! git diff --exit-code --quiet; then
+            echo "❌ There are pending automated fixes. Run 'dart fix --apply' locally and commit the changes." >&2
+            git diff --stat >&2
+            exit 1
+          fi
+
+      # 3. Strict static analysis (fails on any info/warning/error)
+      - name: Strict static analysis
+        run: flutter analyze --fatal-infos --fatal-warnings
+
+      # 4. Forbidden patterns (general only — personal patterns stay local)
+      - name: Check forbidden patterns
+        run: |
+          set -euo pipefail
+          DENY_PATTERNS=(
+            'lip_[A-Za-z0-9]{32}'
+            'ghp_[A-Za-z0-9]{36}'
+            'gho_[A-Za-z0-9]{36}'
+            'ghu_[A-Za-z0-9]{36}'
+            'ghs_[A-Za-z0-9]{36}'
+            'AKIA[0-9A-Z]{16}'
+            'BEGIN (RSA|DSA|EC|OPENSSH|PRIVATE) KEY'
+            '(?i)password[[:space:]]*=[[:space:]]*[^[:space:]"'\'']+'
+            '(?i)api[_-]?key[[:space:]]*[:=][[:space:]]*[A-Za-z0-9_\-]{20,}'
+          )
+
+          FOUND=0
+          for file in $(git ls-files); do
+            for pattern in "${DENY_PATTERNS[@]}"; do
+              if grep -nE "$pattern" "$file" >/dev/null 2>&1; then
+                echo "❌ Pattern '$pattern' found in $file" >&2
+                grep -nE "$pattern" "$file" | head -3 | sed 's/^/    /' >&2
+                FOUND=1
+              fi
+            done
+          done
+          if [ "$FOUND" -eq 1 ]; then exit 1; fi
+
+      # 5. Spell check (reads cSpell.words and cSpell.overrides from .vscode/settings.json)
+      - name: Spell check
+        run: tool/spellcheck.sh
+        
+      - run: flutter test

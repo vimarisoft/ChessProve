@@ -1,0 +1,7 @@
+global_options:
+  freezed:
+    runs_before:
+      - riverpod_generator
+  json_serializable:
+    runs_before:
+      - riverpod_generator
